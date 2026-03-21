@@ -7,7 +7,7 @@ app = Flask(__name__)
 # --- 1. Model ko Global level par load karein (Sirf ek baar) ---
 # Isse speed badh jayegi aur memory bachegi
 try:
-    with open("dataset/model/model.pkl", 'rb') as obj:
+    with open("model.pkl", 'rb') as obj:
         model = pickle.load(obj)
 except FileNotFoundError:
     print("Error: model.pkl file nahi mili! Check karein ki file app.py ke sath hi hai.")
